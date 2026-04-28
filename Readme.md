@@ -1,0 +1,1 @@
+nodemon src/server.js   to run the backend
